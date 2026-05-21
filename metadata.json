@@ -1,0 +1,6 @@
+{
+  "name": "ONEMSUAN",
+  "description": "The unified modern social platform, communication system, study hub, and marketplace for MSUan students across all Mindanao State University campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

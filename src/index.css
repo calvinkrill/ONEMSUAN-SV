@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --color-brand-maroon: #800000;
+  --color-brand-gold: #ffb300;
+}
+
+/* Base style resets */
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Fluid UI Presets */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulseBorder {
+  0%, 100% { border-color: rgba(128, 0, 0, 0.2); }
+  50% { border-color: rgba(255, 179, 0, 0.6); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-border {
+  animation: pulseBorder 3s infinite ease-in-out;
+}
+
+/* Custom Scrollbar for modern dashboards */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Premium Form Inputs with Transition */
+input, textarea, select {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Smooth zoom transition for product thumbnails */
+.image-zoom-hover {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.image-zoom-hover:hover {
+  transform: scale(1.05);
+}
+
+/* --- MODERN UI 3D STYLES & LUXURY RED-GOLD THEMING --- */
+
+/* Tactical 3D Raised Card with Red-Gold Micro-elevation & Satin Border Highlight */
+.card-3d {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-bottom: 4px solid #7A0010; /* Main Corporate Red base bevel */
+  box-shadow: 0 4px 10px rgba(122, 0, 16, 0.04), 0 2px 4px rgba(0, 0, 0, 0.02), inset 0 1.5px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, border-color 0.2s ease;
+  will-change: transform, box-shadow;
+}
+
+.card-3d:hover {
+  transform: translateY(-5px);
+  border-bottom-color: #D4AF37; /* Shifts to Crown Gold bevel on hover */
+  box-shadow: 0 18px 28px rgba(122, 0, 16, 0.08), 0 8px 12px rgba(212, 175, 55, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Luxury Satin Red-Gold Dynamic Gradient */
+.bg-sublime-gradient {
+  background: linear-gradient(135deg, #7A0010 0%, #950A1A 40%, #B01024 70%, #D4AF37 100%);
+}
+
+.shadow-gold-lux {
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.25);
+}
+
+/* Ultimate satisfying 3D pushable button (Tactile & Physically Depressive) */
+.btn-3d-primary {
+  position: relative;
+  background: linear-gradient(135deg, #7A0010 0%, #9E0C1B 100%);
+  border: 1px solid rgba(122, 0, 16, 0.3);
+  border-bottom: 5px solid #4a0007;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(122, 0, 16, 0.15), 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.12s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-3d-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+  box-shadow: 0 8px 20px rgba(122, 0, 16, 0.22), 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.btn-3d-primary:active {
+  transform: translateY(3.5px);
+  border-bottom-width: 1px;
+  box-shadow: 0 2px 4px rgba(122, 0, 16, 0.12);
+}
+
+/* Secondary 3D light button with Gold accents */
+.btn-3d-secondary {
+  background: #ffffff;
+  position: relative;
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  border-bottom: 4px solid rgba(212, 175, 55, 0.5); /* Antique Gold base bevel */
+  color: #2c3e50;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.12s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-3d-secondary:hover {
+  transform: translateY(-1px);
+  background: #fffdf9;
+  border-bottom-color: rgba(212, 175, 55, 0.85);
+  box-shadow: 0 6px 12px rgba(122, 0, 16, 0.03), 0 2px 4px rgba(212, 175, 55, 0.05);
+}
+
+.btn-3d-secondary:active {
+  transform: translateY(2px);
+  border-bottom-width: 1.5px;
+  background: #fdfaf2;
+  box-shadow: inset 0 2px 4px rgba(122, 0, 16, 0.05);
+}
+
+/* 3D Glass pillowed badges with gold shine */
+.badge-3d {
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7), 0 2px 4px rgba(122, 0, 16, 0.05);
+  border-bottom: 2px solid rgba(122, 0, 16, 0.15);
+  text-shadow: 0 0.5px 1px rgba(255,255,255,0.4);
+}
+
+.badge-3d-gold {
+  background: linear-gradient(135deg, #ffdf7a 0%, #D4AF37 100%);
+  color: #4a3400;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-bottom: 2.5px solid #aa8510;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8), 0 3px 6px rgba(212, 175, 55, 0.1);
+  text-shadow: 0 0.5px 0.5px rgba(255,255,255,0.5);
+}
+
+/* Depth text styled labels */
+.text-3d {
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 3px rgba(122, 0, 16, 0.06);
+}
+
+.text-3d-dark {
+  text-shadow: 0 1px 0 rgba(0,0,0,0.6), 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(to right, #FFF275, #FFD700, #F39C12);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 3D Interactive tabs indicator */
+.tab-3d-active {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 10px rgba(122, 0, 16, 0.15), 0 1px 0 rgba(0,0,0,0.1);
+  border-bottom: 4px solid #7A0010;
+}
+
